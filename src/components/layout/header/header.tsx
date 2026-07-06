@@ -61,7 +61,7 @@ export default function Header() {
             </button>
 
             <Link
-              href="#"
+              href="https://allknowledge34.github.io/commingsoon/"
               className="lg:inline-flex items-center px-5 py-3 gradient-btn hidden text-sm text-white rounded-full button-bg h-11"
             >
               Add to Chrome

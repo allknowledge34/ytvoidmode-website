@@ -4,6 +4,7 @@ import type { Viewport } from 'next';
 import { ThemeProvider } from 'next-themes';
 import { Onest } from 'next/font/google';
 import './globals.css';
+import Script from "next/script";
 
 const onest = Onest({
   subsets: ['latin'],
@@ -140,12 +141,31 @@ export default function RootLayout({
       <body
         className={`bg-gray-50 dark:bg-dark-secondary min-h-screen flex flex-col ${onest.className}`}
       >
+
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-HYWJQLL2PS"
+          strategy="afterInteractive"
+        />
+
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-HYWJQLL2PS');
+    `}
+        </Script>
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+
         <ThemeProvider disableTransitionOnChange>
-          <div className="isolate flex flex-col flex-1">{children}</div>
+          <div className="isolate flex flex-col flex-1">
+            {children}
+          </div>
         </ThemeProvider>
       </body>
     </html>

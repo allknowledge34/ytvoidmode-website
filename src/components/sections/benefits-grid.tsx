@@ -175,7 +175,7 @@ export default function BenefitsGrid() {
                     Built natively on Manifest V3. No heavy scripts, no telemetry, and minimal impact on your system resources.
                   </p>
                   <Link
-                    href="#"
+                    href="https://allknowledge34.github.io/commingsoon/"
                     className="font-medium inline-block text-sm text-white rounded-full bg-primary-500 hover:bg-primary-600 transition py-3 px-6"
                   >
                     Add to Chrome
