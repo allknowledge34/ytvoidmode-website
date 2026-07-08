@@ -103,7 +103,7 @@ export default function MainMobileNav({ isOpen }: MobileMenuProps) {
         <div className="flex flex-col pt-2 pb-3 space-y-3 px-8">
 
           <Link
-            href="https://allknowledge34.github.io/commingsoon/"
+            href="https://chromewebstore.google.com/detail/fipeajdoplbbflhdonaapieficgmekpg?utm_source=item-share-cb"
             className="flex items-center px-5 py-3 gradient-btn  justify-center text-sm text-white rounded-full button-bg h-11"
           >
             Add to Chrome

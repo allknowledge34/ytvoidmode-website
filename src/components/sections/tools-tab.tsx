@@ -62,7 +62,7 @@ export default function AIToolsTabs() {
     {
       id: 'video',
       label: 'Native Performance',
-      icon: <CodeGeneratorIcon className="w-8 h-8"/>,
+      icon: <CodeGeneratorIcon className="w-8 h-8" />,
       lightImage: '/images/tab-image/tab-image-3.jpg',
       darkImage: '/images/tab-image/tab-image-3-dark.jpg',
       title: 'Lightning-fast experience',
@@ -103,11 +103,10 @@ export default function AIToolsTabs() {
                   <button
                     key={tab.id}
                     onClick={() => setActiveTab(tab.id)}
-                    className={`flex items-center h-12 gap-2 px-4 py-3 text-sm font-medium transition-colors duration-200 rounded-full ${
-                      activeTab === tab.id
+                    className={`flex items-center h-12 gap-2 px-4 py-3 text-sm font-medium transition-colors duration-200 rounded-full ${activeTab === tab.id
                         ? 'bg-white dark:text-white/90 dark:bg-white/10 text-gray-800'
                         : 'text-gray-500 dark:text-gray-400 bg-transparent'
-                    }`}
+                      }`}
                   >
                     {tab.icon}
                     <span className="truncate">{tab.label}</span>
@@ -155,9 +154,16 @@ export default function AIToolsTabs() {
               <p className="max-w-xl mx-auto mb-6 text-sm text-gray-500 dark:text-gray-400">
                 {currentTab.description}
               </p>
-              <button className="px-6 py-3 text-sm font-medium text-white transition-colors rounded-full bg-primary-500 hover:bg-primary-600">
-                Add to Chrome
-              </button>
+              <a
+                href="https://chromewebstore.google.com/detail/fipeajdoplbbflhdonaapieficgmekpg?utm_source=item-share-cb"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block"
+              >
+                <button className="px-6 py-3 text-sm font-medium text-white transition-colors rounded-full bg-primary-500 hover:bg-primary-600">
+                  Add to Chrome
+                </button>
+              </a>
             </div>
           </div>
         </div>

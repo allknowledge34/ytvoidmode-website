@@ -104,7 +104,7 @@ export default function Footer() {
                   </span>
                   <nav className="flex flex-col space-y-3">
                     <Link
-                      href="#"
+                      href="https://chromewebstore.google.com/detail/fipeajdoplbbflhdonaapieficgmekpg?utm_source=item-share-cb"
                       className="text-sm font-normal text-gray-400 transition hover:text-white"
                     >
                       Add to Chrome
